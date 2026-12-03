@@ -89,6 +89,78 @@ const PROJECTS: Project[] = [
       },
     ],
   },
+  {
+    title: "Clínica Corpo Terra",
+    subtitle: "Site de agendamento e sistema de gestão para clínica de terapia integrativa",
+    year: "2026",
+    role: "Discovery, UX, UI e build",
+    status: "Em fase de teste",
+    link: "https://clinicacorpoterra.vercel.app/",
+    image: "/media/case-corpoterra.jpg",
+    tags: ["Service Design", "Agendamento Online", "Permissões por Perfil", "IA de Atendimento"],
+    process: [
+      {
+        phase: "Contexto",
+        note: "A clínica precisava que o paciente marcasse a própria consulta e que a equipe cuidasse de agenda, pacientes e atendimento em um só lugar.",
+      },
+      {
+        phase: "Pesquisa",
+        note: "Levantamento das necessidades com o cliente e análise do protótipo por quatro ângulos (escopo, telas, dados e falhas), que apontou o que faltava antes de virar sistema.",
+      },
+      {
+        phase: "Definição",
+        note: "Projeto dividido em duas fases, clínica primeiro e loja depois. Regras de acesso definidas por perfil: prontuário só para profissionais.",
+      },
+      {
+        phase: "Ideação",
+        note: "Agendamento em poucos passos, telas separadas para paciente e profissional e uma atendente de IA, a Clara, que informa, agenda e encaminha à equipe, sem orientar sobre saúde.",
+      },
+      {
+        phase: "Construção",
+        note: "HTML, CSS e JavaScript publicados na Vercel; banco, login e funções no Supabase; Clara com a API da Anthropic e WhatsApp em número de teste.",
+      },
+      {
+        phase: "Resultado",
+        note: "Site e sistema no ar em fase de teste, ainda antes da entrega ao cliente final.",
+      },
+    ],
+  },
+  {
+    title: "NewCRM",
+    subtitle: "Produto próprio · CRM com WhatsApp, IA e rastreamento de vendas",
+    year: "2026",
+    role: "Produto, UX, UI e build",
+    status: "Em desenvolvimento",
+    link: "https://newcrm-eosin.vercel.app/",
+    image: "/media/case-newcrm.jpg",
+    tags: ["Product Design", "CRM", "Design System", "IA de Atendimento"],
+    process: [
+      {
+        phase: "Contexto",
+        note: "Um CRM feito sob medida para um congresso provou valor com leads reais. O NewCRM nasceu para transformar essa base em um produto separado, vendido por assinatura.",
+      },
+      {
+        phase: "Pesquisa",
+        note: "Lições do que já rodava em produção, como a IA que saía do assunto, e referências de mercado como Kommo, Clint e Monday.",
+      },
+      {
+        phase: "Definição",
+        note: "Módulos centrais: funil de vendas, conversas, IA de atendimento, campanhas e equipe, com permissões aplicadas no banco de dados.",
+      },
+      {
+        phase: "Ideação",
+        note: "Cada lead identificado pelo canal de origem, para reunir WhatsApp e Instagram no mesmo funil. A IA, chamada Neo, responde dentro de limites definidos por cliente.",
+      },
+      {
+        phase: "Construção",
+        note: "Interface em HTML, CSS e JavaScript com design system baseado no IBM Carbon; Supabase no backend; telas de tráfego e um servidor MCP para consultar os dados a partir de uma IA.",
+      },
+      {
+        phase: "Resultado",
+        note: "Em desenvolvimento, com a página de apresentação ainda em rascunho.",
+      },
+    ],
+  },
 ];
 
 export default function Projects() {
